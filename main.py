@@ -1,3 +1,5 @@
+print("=== Personal Finance Tracker ===")
+
 salary = int(input("Enter your salary: "))
 food = int(input("Enter your food expenses: "))
 transport = int(input("Enter your transport expenses: "))
