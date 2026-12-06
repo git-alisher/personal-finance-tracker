@@ -1,11 +1,16 @@
 print("=== Personal Finance Tracker ===")
 
 salary = int(input("Enter your salary: "))
-food = int(input("Enter your food expenses: "))
-transport = int(input("Enter your transport expenses: "))
-expenses = int(input("Enter your other expnses: "))
+general_expenses = 0
 
-general_expenses = food + transport + expenses
+while True:
+    expense = int(input("Enter expenses: "))
+
+    if expense == 0:
+        break
+    general_expenses += expense
+    print (expense)    
+
 balance = salary - general_expenses
 if salary > 0:
     procent_saving = balance / salary * 100
