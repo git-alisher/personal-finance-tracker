@@ -1,0 +1,3 @@
+Food: 3000
+Taxi: 1500
+Coffee: 1000
